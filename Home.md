@@ -1,1 +1,4 @@
-Welcome to the jksn-2017 wiki!
+- Overview document
+- Research Policies
+- IRB
+
