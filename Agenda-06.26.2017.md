@@ -18,7 +18,7 @@ Next steps for SR:
 - 06.28.2017 documents for sections, and flesh out the 
 
 
-## Web Service in City Gov
+## Making Web Services Work for City Gov and for Citizens
 
 Had a chat with Candace - she's supportive, and agrees that legistar is a nightmare to use... 
 
