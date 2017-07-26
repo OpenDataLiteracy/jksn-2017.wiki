@@ -14,3 +14,4 @@ An initial goal is to set up [Councilmatic](https://www.councilmatic.org/). Next
 
 ## Other Notes:
 1. [Listen to Lianne La Havas](https://www.youtube.com/watch?v=9HUV5a7MgS4)
+2. [What you know about LLH?](https://www.youtube.com/watch?v=f845_v41YFo)
