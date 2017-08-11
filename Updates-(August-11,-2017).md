@@ -12,8 +12,8 @@ I know I need to go through the most recent section addition to add citations, g
 - Aiming to add citations to everything on Monday.
 - Looking to hear feedback on current work on Monday so I can put changes through on Tuesday for additional feedback on Wednesday?
 
-(To be honest, I will just do this all in one batch at some point)
 - Begin using Zotero group: https://www.zotero.org/groups/1570065/transparencyreview
+   - To be honest, I will just do this all in one batch at some point
 
 ## Other Important Notes:
 1. Didn't get nearly as much as I would have liked this week. Want to be upfront about that and apologize.
